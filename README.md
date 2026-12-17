@@ -21,10 +21,7 @@ I build web and mobile apps with React, TypeScript, React Native and Flutter. Fo
 
 ### Tools I use
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Credux%2Cflutter%2Cdart%2Cnodejs%2Cpy%2Cvite%2Ctailwind%2Cjest%2Cgit%2Cfigma&theme=dark">
-  <img alt="TypeScript, JavaScript, React, Next.js, Redux, Flutter, Dart, Node.js, Python, Vite, Tailwind CSS, Jest, Git, Figma" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,flutter,dart,nodejs,py,vite,tailwind,jest,git,figma&theme=light">
-</picture>
+<img alt="TypeScript, JavaScript, React, Next.js, Redux, Flutter, Dart, Node.js, Python, Vite, Tailwind CSS, Jest, Git, Figma" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,flutter,dart,nodejs,py,vite,tailwind,jest,git,figma&theme=dark">
 
 ### A year of commits
 
